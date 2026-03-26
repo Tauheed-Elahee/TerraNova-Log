@@ -1,0 +1,60 @@
+Input Notebook:  /home/thegreat/Projects/fix/TerraNova-Notebook/3-geometric-analysis.ipynb
+Output Notebook: /home/thegreat/Projects/fix/TerraNova-Notebook/output/notebooks/3-geometric-analysis.ipynb
+Executing notebook with kernel: python3
+Executing Cell 1---------------------------------------
+Ending Cell 1------------------------------------------
+Executing Cell 2---------------------------------------
+Ending Cell 2------------------------------------------
+Executing Cell 3---------------------------------------
+Ending Cell 3------------------------------------------
+Executing Cell 4---------------------------------------
+X shape:        (1879, 3072)
+concepts shape: (1879, 6)
+D_snomed shape: (1879, 1879)
+
+Ending Cell 4------------------------------------------
+Executing Cell 5---------------------------------------
+Ending Cell 5------------------------------------------
+Executing Cell 6---------------------------------------
+Size of graph: 1879
+Number of connected components: 8
+Size of largest connected component: 1777
+Size of other connected components: [1777   31   21   19   10    8    8    5]
+
+Ending Cell 6------------------------------------------
+Executing Cell 7---------------------------------------
+LCC size: 1777
+Geodesic distances — finite: 3157729, infinite: 0
+
+Ending Cell 7------------------------------------------
+Executing Cell 8---------------------------------------
+hex_colors computed for 1777 LCC concepts
+
+Ending Cell 8------------------------------------------
+Executing Cell 9---------------------------------------
+Ending Cell 9------------------------------------------
+Executing Cell 10--------------------------------------
+Explained variance ratio (3 PCs): 0.1639
+
+Ending Cell 10-----------------------------------------
+Executing Cell 11--------------------------------------
+Ending Cell 11-----------------------------------------
+Executing Cell 12--------------------------------------
+Ending Cell 12-----------------------------------------
+Executing Cell 13--------------------------------------
+Ending Cell 13-----------------------------------------
+Executing Cell 14--------------------------------------
+<Figure size 1050x1050 with 1 Axes>
+Ending Cell 14-----------------------------------------
+Executing Cell 15--------------------------------------
+<Figure size 1050x1050 with 1 Axes>
+Ending Cell 15-----------------------------------------
+Executing Cell 16--------------------------------------
+<Figure size 1050x1050 with 1 Axes>
+Ending Cell 16-----------------------------------------
+
+[3-geometric-analysis.ipynb]
+  papermill: executing...
+  nbconvert: converting to HTML...
+  wrote /home/thegreat/Projects/fix/TerraNova-Notebook/output/notebooks/3-geometric-analysis.ipynb
+  wrote /home/thegreat/Projects/fix/TerraNova-Notebook/output/html/3-geometric-analysis.html

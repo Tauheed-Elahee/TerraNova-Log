@@ -1,0 +1,459 @@
+Input Notebook:  /home/thegreat/Projects/fix/TerraNova-Notebook/1-snomed-concept-selection.ipynb
+Output Notebook: /home/thegreat/Projects/fix/TerraNova-Notebook/output/notebooks/1-snomed-concept-selection.ipynb
+Executing notebook with kernel: python3
+Executing Cell 1---------------------------------------
+Ending Cell 1------------------------------------------
+Executing Cell 2---------------------------------------
+Ending Cell 2------------------------------------------
+Executing Cell 3---------------------------------------
+Ending Cell 3------------------------------------------
+Executing Cell 4---------------------------------------
+Ending Cell 4------------------------------------------
+Executing Cell 5---------------------------------------
+Total active concepts: 2010
+
+Ending Cell 5------------------------------------------
+Executing Cell 6---------------------------------------
+
+https://snowstorm.snomed.consultologist.ai/MAIN/concepts/76752008
+  Top-level keys: ['conceptId', 'active', 'definitionStatus', 'moduleId', 'effectiveTime', 'fsn', 'pt', 'id', 'idAndFsnTerm']
+  semanticTag present: False
+  fsn: Breast structure (body structure)
+
+
+https://snowstorm.snomed.consultologist.ai/browser/MAIN/concepts/76752008
+  Top-level keys: ['conceptId', 'fsn', 'pt', 'active', 'effectiveTime', 'released', 'releasedEffectiveTime', 'moduleId', 'definitionStatus', 'descriptions', 'annotations', 'classAxioms', 'gciAxioms', 'relationships', 'alternateIdentifiers', 'validationResults']
+  semanticTag present: False
+  fsn: Breast structure (body structure)
+
+Ending Cell 6------------------------------------------
+Executing Cell 7---------------------------------------
+   concept_id                                preferred_term  \
+0  1348266008  Breast Imaging and Reporting and Data System   
+1   717130009            Breast Cancer Risk Assessment Tool   
+2   717129004                                   Claus Model   
+3    76752008                              Breast structure   
+4   715148001                Entire hair follicle of breast   
+5   312516008                    Superficial vein of breast   
+6   279005008                              Region of breast   
+7    68192009         Structure of areolar tissue of breast   
+8    77831004   Structure of upper inner quadrant of breast   
+9   735083009                           Part of left breast   
+
+                                                 fsn      semantic_tag  \
+0  Breast Imaging and Reporting and Data System (...  assessment scale   
+1  Breast Cancer Risk Assessment Tool (assessment...  assessment scale   
+2  Claus Model Lifetime Breast Cancer Risk Assess...  assessment scale   
+3                  Breast structure (body structure)    body structure   
+4    Entire hair follicle of breast (body structure)    body structure   
+5  Structure of superficial vein of breast (body ...    body structure   
+6     Structure of region of breast (body structure)    body structure   
+7  Structure of areolar tissue of breast (body st...    body structure   
+8  Structure of upper inner quadrant of breast (b...    body structure   
+9               Part of left breast (body structure)    body structure   
+
+  query_group  
+0      breast  
+1      breast  
+2      breast  
+3      breast  
+4      breast  
+5      breast  
+6      breast  
+7      breast  
+8      breast  
+9      breast  
+semantic_tag
+procedure                  635
+disorder                   606
+finding                    243
+observable entity          170
+body structure             100
+situation                   58
+specimen                    51
+physical object             50
+organism                    32
+morphologic abnormality     19
+qualifier value             18
+substance                    8
+regime/therapy               5
+environment                  4
+event                        3
+assessment scale             3
+cell                         1
+cell structure               1
+occupation                   1
+record artifact              1
+staging scale                1
+Name: count, dtype: int64
+query_group
+breast    2010
+Name: count, dtype: int64
+
+Ending Cell 7------------------------------------------
+Executing Cell 8---------------------------------------
+Ending Cell 8------------------------------------------
+Executing Cell 9---------------------------------------
+404  https://snowstorm.snomed.consultologist.ai/MAIN/concepts/1348266008/ancestors
+
+200  https://snowstorm.snomed.consultologist.ai/browser/MAIN/concepts/1348266008/ancestors
+404  https://snowstorm.snomed.consultologist.ai/snowstorm/snomed-ct/MAIN/concepts/1348266008/ancestors
+
+Ending Cell 9------------------------------------------
+Executing Cell 10--------------------------------------
+  20/2010 processed
+
+  40/2010 processed
+
+  60/2010 processed
+
+  80/2010 processed
+
+  100/2010 processed
+
+  120/2010 processed
+
+  140/2010 processed
+
+  160/2010 processed
+
+  180/2010 processed
+
+  200/2010 processed
+
+  220/2010 processed
+
+  240/2010 processed
+
+  260/2010 processed
+
+  280/2010 processed
+
+  300/2010 processed
+
+  320/2010 processed
+
+  340/2010 processed
+
+  360/2010 processed
+
+  380/2010 processed
+
+  400/2010 processed
+
+  420/2010 processed
+
+  440/2010 processed
+
+  460/2010 processed
+
+  480/2010 processed
+
+  500/2010 processed
+
+  520/2010 processed
+
+  540/2010 processed
+
+  560/2010 processed
+
+  580/2010 processed
+
+  600/2010 processed
+
+  620/2010 processed
+
+  640/2010 processed
+
+  660/2010 processed
+
+  680/2010 processed
+
+  700/2010 processed
+
+  720/2010 processed
+
+  740/2010 processed
+
+  760/2010 processed
+
+  780/2010 processed
+
+  800/2010 processed
+
+  820/2010 processed
+
+  840/2010 processed
+
+  860/2010 processed
+
+  880/2010 processed
+
+  900/2010 processed
+
+  920/2010 processed
+
+  940/2010 processed
+
+  960/2010 processed
+
+  980/2010 processed
+
+  1000/2010 processed
+
+  1020/2010 processed
+
+  1040/2010 processed
+
+  1060/2010 processed
+
+  1080/2010 processed
+
+  1100/2010 processed
+
+  1120/2010 processed
+
+  1140/2010 processed
+
+  1160/2010 processed
+
+  1180/2010 processed
+
+  1200/2010 processed
+
+  1220/2010 processed
+
+  1240/2010 processed
+
+  1260/2010 processed
+
+  1280/2010 processed
+
+  1300/2010 processed
+
+  1320/2010 processed
+
+  1340/2010 processed
+
+  1360/2010 processed
+
+  1380/2010 processed
+
+  1400/2010 processed
+
+  1420/2010 processed
+
+  1440/2010 processed
+
+  1460/2010 processed
+
+  1480/2010 processed
+
+  1500/2010 processed
+
+  1520/2010 processed
+
+  1540/2010 processed
+
+  1560/2010 processed
+
+  1580/2010 processed
+
+  1600/2010 processed
+
+  1620/2010 processed
+
+  1640/2010 processed
+
+  1660/2010 processed
+
+  1680/2010 processed
+
+  1700/2010 processed
+
+  1720/2010 processed
+
+  1740/2010 processed
+
+  1760/2010 processed
+
+  1780/2010 processed
+
+  1800/2010 processed
+
+  1820/2010 processed
+
+  1840/2010 processed
+
+  1860/2010 processed
+
+  1880/2010 processed
+
+  1900/2010 processed
+
+  1920/2010 processed
+
+  1940/2010 processed
+
+  1960/2010 processed
+
+  1980/2010 processed
+
+  2000/2010 processed
+
+Done. 1879 with ancestors, 0 skipped (400), 0 skipped (404), 131 skipped (500).
+Proceeding with 1879 concepts.
+Saved data/concepts.csv
+
+Ending Cell 10-----------------------------------------
+Executing Cell 11--------------------------------------
+Building 1879×1879 distance matrix...
+Ancestor set sizes — min: 2, max: 105, mean: 21.2
+
+Distance matrix shape: (1879, 1879)
+Min: 1.0, Max: 182.0, Mean: 35.66
+
+Ending Cell 11-----------------------------------------
+Executing Cell 12--------------------------------------
+Saved data/ontological_distances.csv
+
+Ending Cell 12-----------------------------------------
+Input Notebook:  /home/thegreat/Projects/fix/TerraNova-Notebook/2-generate-embeddings.ipynb
+Output Notebook: /home/thegreat/Projects/fix/TerraNova-Notebook/output/notebooks/2-generate-embeddings.ipynb
+Executing notebook with kernel: python3
+Executing Cell 1---------------------------------------
+Ending Cell 1------------------------------------------
+Executing Cell 2---------------------------------------
+Ending Cell 2------------------------------------------
+Executing Cell 3---------------------------------------
+Ending Cell 3------------------------------------------
+Executing Cell 4---------------------------------------
+1879 concepts loaded
+
+Embedding matrix shape: (1879, 3072)
+
+Saved data/embeddings_raw.csv
+
+Ending Cell 4------------------------------------------
+Executing Cell 5---------------------------------------
+Ending Cell 5------------------------------------------
+Executing Cell 6---------------------------------------
+After filtering: 1879 concepts, 3072 dims
+Norm check (should be ~1.0): min=1.000000, max=1.000000
+
+Ending Cell 6------------------------------------------
+Executing Cell 7---------------------------------------
+Saved:
+  data/embeddings_normalised.csv
+  data/concepts_filtered.csv
+  data/ontological_distances_filtered.csv
+
+Ending Cell 7------------------------------------------
+Input Notebook:  /home/thegreat/Projects/fix/TerraNova-Notebook/3-geometric-analysis.ipynb
+Output Notebook: /home/thegreat/Projects/fix/TerraNova-Notebook/output/notebooks/3-geometric-analysis.ipynb
+Executing notebook with kernel: python3
+Executing Cell 1---------------------------------------
+Ending Cell 1------------------------------------------
+Executing Cell 2---------------------------------------
+Ending Cell 2------------------------------------------
+Executing Cell 3---------------------------------------
+Ending Cell 3------------------------------------------
+Executing Cell 4---------------------------------------
+X shape:        (1879, 3072)
+concepts shape: (1879, 6)
+D_snomed shape: (1879, 1879)
+
+Ending Cell 4------------------------------------------
+Executing Cell 5---------------------------------------
+Ending Cell 5------------------------------------------
+Executing Cell 6---------------------------------------
+Size of graph: 1879
+Number of connected components: 8
+Size of largest connected component: 1777
+Size of other connected components: [1777   31   21   19   10    8    8    5]
+
+Ending Cell 6------------------------------------------
+Executing Cell 7---------------------------------------
+LCC size: 1777
+Geodesic distances — finite: 3157729, infinite: 0
+
+Ending Cell 7------------------------------------------
+Executing Cell 8---------------------------------------
+hex_colors computed for 1777 LCC concepts
+
+Ending Cell 8------------------------------------------
+Executing Cell 9---------------------------------------
+Ending Cell 9------------------------------------------
+Executing Cell 10--------------------------------------
+Explained variance ratio (3 PCs): 0.1639
+
+Ending Cell 10-----------------------------------------
+Executing Cell 11--------------------------------------
+Ending Cell 11-----------------------------------------
+Executing Cell 12--------------------------------------
+Ending Cell 12-----------------------------------------
+Traceback (most recent call last):
+  File "/usr/bin/papermill", line 8, in <module>
+    sys.exit(papermill())
+             ~~~~~~~~~^^
+  File "/usr/lib/python3/dist-packages/click/core.py", line 1161, in __call__
+    return self.main(*args, **kwargs)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/click/core.py", line 1082, in main
+    rv = self.invoke(ctx)
+  File "/usr/lib/python3/dist-packages/click/core.py", line 1443, in invoke
+    return ctx.invoke(self.callback, **ctx.params)
+           ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/click/core.py", line 788, in invoke
+    return __callback(*args, **kwargs)
+  File "/usr/lib/python3/dist-packages/click/decorators.py", line 33, in new_func
+    return f(get_current_context(), *args, **kwargs)
+  File "/usr/lib/python3/dist-packages/papermill/cli.py", line 235, in papermill
+    execute_notebook(
+    ~~~~~~~~~~~~~~~~^
+        input_path=input_path,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    ...<15 lines>...
+        execution_timeout=execution_timeout,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/lib/python3/dist-packages/papermill/execute.py", line 131, in execute_notebook
+    raise_for_execution_errors(nb, output_path)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3/dist-packages/papermill/execute.py", line 251, in raise_for_execution_errors
+    raise error
+papermill.exceptions.PapermillExecutionError: 
+---------------------------------------------------------------------------
+Exception encountered at "In [7]":
+---------------------------------------------------------------------------
+NameError                                 Traceback (most recent call last)
+Cell In[7], line 1
+----> 1 fig2 = interactive_3d_plot_by_tag(
+      2     Xp,
+      3     labels=concepts_lcc["preferred_term"].values,
+      4     colors=hex_colors,
+      5     groups=concepts_lcc["semantic_tag"].values,
+      6     point_size=3,
+      7 )
+      8 fig2.write_html("data/interactive_3d_by_tag.html", include_plotlyjs=True)
+      9 fig2.show()
+
+NameError: name 'interactive_3d_plot_by_tag' is not defined
+
+  ERROR: papermill failed (see above)
+
+[1-snomed-concept-selection.ipynb]
+  papermill: executing...
+  nbconvert: converting to HTML...
+  wrote /home/thegreat/Projects/fix/TerraNova-Notebook/output/notebooks/1-snomed-concept-selection.ipynb
+  wrote /home/thegreat/Projects/fix/TerraNova-Notebook/output/html/1-snomed-concept-selection.html
+
+[2-generate-embeddings.ipynb]
+  papermill: executing...
+  nbconvert: converting to HTML...
+  wrote /home/thegreat/Projects/fix/TerraNova-Notebook/output/notebooks/2-generate-embeddings.ipynb
+  wrote /home/thegreat/Projects/fix/TerraNova-Notebook/output/html/2-generate-embeddings.html
+
+[3-geometric-analysis.ipynb]
+  papermill: executing...
